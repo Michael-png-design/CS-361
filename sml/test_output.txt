@@ -1,0 +1,41 @@
+Standard ML of New Jersey v110.79 [built: Mon Apr 22 10:14:55 2024]
+- val f_poly = fn : real * real -> real
+val ex1 = 3 : int
+val ex2 = 5 : int
+[autoloading]
+[library $SMLNJ-BASIS/basis.cm is stable]
+[library $SMLNJ-BASIS/(basis.cm):basis-common.cm is stable]
+[autoloading done]
+val ex3 = 1.41421356237 : real
+val ex4 = false : bool
+val ex5 = false : bool
+val neg_real = ~1.2 : real
+val sci_real = 1.5E12 : real
+val neg_int = ~12 : int
+val str_nine = "nine" : string
+val str_empty = "" : string
+val three = 3 : int
+val five = 5 : int
+val eight = 8 : int
+val double = fn : int -> int
+val double_res = 444 : int
+val max = fn : int * int * int -> int
+val max_res = 3 : int
+val factorial = fn : int -> int
+val fact_5 = 120 : int
+val fact_10 = 3628800 : int
+val gcd = fn : int * int -> int
+val gcd_1 = 6 : int
+val gcd_2 = 1 : int
+val gcd_3 = 1 : int
+val gcd_4 = 5 : int
+val t1 = (1,2,3) : int * int * int
+val t2 = (4,(5.0,6)) : int * (real * int)
+val t3 = (7,8.0,"nine") : int * real * string
+val t1_1 = 1 : int
+val t2_1 = 4 : int
+val t2_2 = (5.0,6) : real * int
+val t2_2_2 = 6 : int
+val t3_3 = "nine" : string
+stdIn:53.16 Error: syntax error found at SEMICOLON
+- 
