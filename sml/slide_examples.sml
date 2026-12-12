@@ -69,7 +69,7 @@ val t2_2_2 = #2(#2(t2));
 val t3_3 = #3(t3);
 
 
-val list_ints =;
+val list_ints = [1, 2, 3];
 val list_bools = [true, false, true];
 val list_nested = [[1, 2, 3], [4, 5], [6]];
 val empty_list = [];
@@ -81,7 +81,7 @@ val tl_1 = tl[1, 2, 3];
 val tl_2 = tl[[1, 2], [3]];
 
 val cons_1 = 5 :: [];
-val cons_2 = 1 ::;
+val cons_2 = 1 :: [2, 3];
 val cons_3 = [1, 2] :: [[3], [4, 5, 6, 7]];
 
 val eq_1 = ([1, 2, 3] = [1, 2, 3]);
@@ -115,7 +115,7 @@ fun reverse(L) =
     if L = nil then nil
     else reverse(tl(L)) @ [hd(L)];
 
-val rev_1 = reverse;
+val rev_1 = reverse [1, 2, 3];
 
 
 val tuple_eq = ((1, 2) = (2, 3));
